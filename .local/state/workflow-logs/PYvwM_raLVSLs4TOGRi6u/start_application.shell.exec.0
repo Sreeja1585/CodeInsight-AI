@@ -1,0 +1,4 @@
+◇ injected env (0) from .env [2m// tip: ⌘ override existing { override: true }[0m
+✅ Database schema ready
+🚀 CodeInsight AI running at http://0.0.0.0:5000
+✅ Using model: openai/gpt-oss-120b:free
